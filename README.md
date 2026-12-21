@@ -1,5 +1,7 @@
 # NeuralScreen AMD
 
+[![Buy me a coffee](https://img.shields.io/badge/Buy_me_a_coffee-Boosty-F15F2C?logo=boosty&logoColor=white)](https://boosty.to/perseval/donate) [![Support the project](https://img.shields.io/badge/Support_the_project-Boosty-F15F2C?logo=boosty&logoColor=white)](https://boosty.to/perseval)
+
 > [!IMPORTANT]
 > **This is a test build: its purpose is to collect logs from real AMD
 > Radeon cards and see how it goes on them.** The neural pass has never run
